@@ -1,0 +1,19 @@
+{
+  "name": "gerador-testes-unitarios",
+  "version": "1.0.0",
+  "description": "Ferramenta que analisa componentes React e gera arquivos de teste automatizados utilizando Jest",
+  "main": "src/index.js",
+  "bin": {
+    "gerar-testes": "./src/index.js"
+  },
+  "scripts": {
+    "test": "jest --no-cache --testPathPattern='tests/'",
+    "start": "node src/index.js"
+  },
+  "keywords": ["react", "jest", "testes", "unitarios", "gerador"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
